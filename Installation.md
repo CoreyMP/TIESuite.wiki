@@ -61,7 +61,9 @@ Pip should now be installed.
 
 ### Step 4 - Installing Python Modules
 
-Now we need to install the modules. From the Resources directory contained in the TIESuite repository, copy and paste the _requirements.txt_ file into the following directory: C:\Python27\Scripts 
+Now we need to install the modules. 
+
+**From the Resources directory contained in the TIESuite repository, copy and paste the _requirements.txt_ file into the following directory: C:\Python27\Scripts** 
 
 You can copy that into the file explorer, or easily navigate there by hand:
 
