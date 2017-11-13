@@ -59,7 +59,17 @@ Pip should now be installed.
 
 **Keep the command line open.** 
 
-### Step 4 - Installing Python Modules
+### Step 4 - Getting the TIE Suite
+
+To actually get a copy of the TIE Suite, go to the following URL: https://github.com/CoreyMP/TIESuite
+
+Click Clone or Download, and select Download ZIP
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/REPD.PNG)
+
+Extract the directory. Make note of the Resources directory, we'll need it for the next step. 
+
+### Step 5 - Installing Python Modules
 
 Now we need to install the modules. 
 
@@ -83,5 +93,13 @@ After a minute or 2, all the modules should be installed. Please note in the ima
 
 ![](https://github.com/CoreyMP/TIESuite/blob/master/Images/WMODD3.PNG)
 
-The modules should now be installed.  
+The modules should now be installed.
+
+### Step 6 - Running the TIE Suite
+
+Finally it's time to use the software. 
+
+To run the TIE Suite, double click the TIE-Suite.py file. 
+
+
 
