@@ -9,6 +9,8 @@ Installing the TIE Suite from scratch involves installing python 2.7-64bit, VLC-
 ## Windows 
 ### Step 1 - Python 2.7 
 
+Python 2.7 is the version currently used by the TIE Suite.
+
 To download the installer for python 2.7 please visit: https://www.python.org/download/releases/2.7/
 
 Select the 64-Bit Installer. 
@@ -17,7 +19,7 @@ Select the 64-Bit Installer.
 
 Proceed to install Python as normal. 
 
-Step 2 - VLC 2.2.6
+### Step 2 - VLC 2.2.6
 
 VLC 2.2.6 is the version currently used by the TIE Suite. 
 
