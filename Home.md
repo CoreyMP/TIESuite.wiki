@@ -12,5 +12,6 @@ The TIE-Suite functions using project files, which themselves are an aggregation
 -	Intervention Recording (MP3 or MP4 file)
 -	An EXCEL workbook 
 
+Whenever you're starting a new project, it is recommended to create a project file to simplify file loading, should you ever need to stop and/or return to the project at a later date. 
 
 
