@@ -4,7 +4,12 @@ For the moment, installing the TIE Suite is somewhat complicated.
 
 It is currently only tested on Windows 7 or newer. 
 
-Installing the TIE Suite from scratch involves installing python 2.7-64bit, VLC-64bit and a package of python modules. 
+Installing the TIE Suite from scratch involves: 
+
+Downloading the TIE Suite repository.
+Installing python 2.7-64bit, VLC-64bit, and a package of python modules.
+
+The entire process should take 10-15 minutes.  
 
 ## Windows 
 ### Step 1 - Python 2.7 
