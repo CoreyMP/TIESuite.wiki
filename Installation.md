@@ -11,6 +11,6 @@ Installing the TIE Suite from scratch involves installing python 2.7-64bit, VLC-
 
 To download the installer for python 2.7 please visit: https://www.python.org/download/releases/2.7/
 
-![](Images/Windows-Python27-Downloads.JPG)
+![](Images/WP27D.PNG)
 
 
