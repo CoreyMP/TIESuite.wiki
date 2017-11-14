@@ -14,6 +14,6 @@ The Video Player has the following Functionality:
 - Pause: Pauses the video.
 - Play: Resumes playing the video, or starts the video if it's stopped.
 - Stop: Stops the video.
-- Mute: Mutes all audio until turned off.
+- Mute: Mutes all audio until re-selected.
 - Volume: A slider that let's you control the volume. (In the example above it's set to 100%) 
 - Progress Bar: A video progress bar that shows the current place in the video in seconds, and allows you to slide the progress to a certain point. (In the example above it's set to 20s)  
