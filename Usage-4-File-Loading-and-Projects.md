@@ -95,4 +95,4 @@ The process is as follows:
 
 > Project --> Save Project
 
-From here, you can repeat the above process for all the sessions with that particular Client and Counselor. 
+From here, you can repeat the above process for all the sessions with that particular Client and Counselor. Then, once you're ready to come back and code them, just load the project file instead. 
