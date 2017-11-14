@@ -8,7 +8,7 @@ Please note, the video player always starts with the volume slider set to 0.
 
 The Video Player looks like this:
 
-![]
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/VID1.png)
 
 The Video Player has the following Functionality:
 - Pause: Pauses the video.
