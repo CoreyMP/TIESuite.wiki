@@ -88,8 +88,11 @@ Then, proceed through the following process to create a new project based off th
 
 The process is as follows:
 > Create Files --> Create New Workbook
+
 > Load Files --> Load Workbook
+
 > Load Files --> Load Video File
+
 > Project --> Save Project
 
 From here, you can repeat the above process for all the sessions with that particular Client and Counselor. 
