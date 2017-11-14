@@ -12,7 +12,18 @@ Installing the TIE Suite from scratch involves:
 The entire process should take 10-15 minutes.  
 
 ## Windows 
-### Step 1 - Python 2.7 
+
+### Step 1 - Getting the TIE Suite
+
+To actually get a copy of the TIE Suite, go to the following URL: https://github.com/CoreyMP/TIESuite
+
+Click Clone or Download, and select Download ZIP
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/REPD.PNG)
+
+Extract the directory. Make note of the Resources directory, we'll need it for step 5. 
+
+### Step 2 - Python 2.7 
 
 Python 2.7 is the version currently used by the TIE Suite.
 
@@ -24,7 +35,7 @@ Select the 64-Bit Installer.
 
 Proceed to install Python as normal. 
 
-### Step 2 - VLC 2.2.6
+### Step 3 - VLC 2.2.6
 
 VLC 2.2.6 is the version currently used by the TIE Suite. 
 
@@ -36,7 +47,7 @@ Click the drop down button, then select the 64-Bit Installer.
 
 Proceed to install VLC as normal. 
 
-### Step 3 - Installing pip
+### Step 4 - Installing pip
 
 The last part of the installation involves installing modules for the software to use. 
 
@@ -63,16 +74,6 @@ After a few seconds pip should be installed. Please note in the image here, I al
 Pip should now be installed. 
 
 **Keep the command line open.** 
-
-### Step 4 - Getting the TIE Suite
-
-To actually get a copy of the TIE Suite, go to the following URL: https://github.com/CoreyMP/TIESuite
-
-Click Clone or Download, and select Download ZIP
-
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/REPD.PNG)
-
-Extract the directory. Make note of the Resources directory, we'll need it for the next step. 
 
 ### Step 5 - Installing Python Modules
 
