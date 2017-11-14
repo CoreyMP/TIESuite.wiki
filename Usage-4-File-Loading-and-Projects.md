@@ -77,3 +77,19 @@ Select a Project file and hit Open.
 You have successfully loaded your Project File into the software.
 
 By doing so, you have also successfully loaded all the associated files into the software. 
+
+## Pro-Tip
+Let's say you have 10 sessions with a client and you don't need to change the themes every time. It can be tedious to constantly be loading files. You can speed this up by loading a project, loading new a Video File and Workbook, and then saving the project as something new. This way you can avoid continuously needing to load themes in by hand every time you start a new project. 
+
+First start by:
+> Projects --> Load Project
+
+Then, proceed through the following process to create a new project based off the original one.
+
+The process is as follows:
+> Create Files --> Create New Workbook
+> Load Files --> Load Workbook
+> Load Files --> Load Video File
+> Project --> Save Project
+
+From here, you can repeat the above process for all the sessions with that particular Client and Counselor. 
