@@ -52,7 +52,7 @@ Navigate to the file:
 
 Open the File:
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/ADDT2.PNG)
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/ADDT1.PNG)
 
 To add a new custom behaviour, we're going to need 4 things:
 
@@ -71,4 +71,13 @@ So, let's say we want to add short arm syndrome to T-Rex. We'll use the followin
 Now, to write this into our theme, we will write it as:
 
 25,SAS,Short Arm Syndrome,2
+
+We will simply add this to the next line in our text file:
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/ADDT2.PNG)
+
+Save your file. 
+
+When you next load this theme into the Suite, it will contain our new custom Behaviour. 
+
 
