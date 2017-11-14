@@ -8,7 +8,7 @@ To Update the TIE Suite, follow the Standard Update Procedure unless otherwise s
 
 - Download the most current version of the TIE-Suite repository and extract to a new directory. 
 
-- Copy over the files from the Workbooks, Projects, Themes and Video Files directories into their - newer counterparts. 
+- Copy over the contents from the Workbooks, Projects, Themes and Video Files directories into their newer counterparts. 
 
 - Delete (or Archive) the old TIE-Suite directory.
 
