@@ -12,7 +12,7 @@ Creating and initializing a new workbook is simple.
 Simply select: 
 >Create Files --> Create New Workbook
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LOADW.PNG)
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LOADW.png)
 
 Enter the name the name of the workbook you'd like to create and hit:
 >Create Workbook
