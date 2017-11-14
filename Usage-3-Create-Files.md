@@ -6,7 +6,7 @@ This page covers:
 - Creating a new Theme
 - Adding custom behaviours to a Theme
 
-### Creating a Workbook
+## Creating a Workbook
 Creating and initializing a new workbook is simple.
 
 Simply select: 
@@ -19,7 +19,7 @@ Enter the name the name of the workbook you'd like to create and hit:
 
 You have now created and initialized a new Workbook within the Workbooks Directory.
 
-### Creating a Theme
+## Creating a Theme
 Themes in the TIE Suite are text files used to generate a button layout used for the TIE Coder.
 
 The TIE Suite comes with a built in function to simplify creating custom themes from a pre-built Master List. 
@@ -44,7 +44,7 @@ Hit Finish.
 
 You have now created a custom Theme within the Themes Directory.
 
-### Adding Custom Behaviours
+## Adding Custom Behaviours
 Since Themes are text files, the easiest way to add a custom behaviour (should you ever need to) is to go to your new custom Theme. We'll use T-Rex as an example. 
 
 Navigate to the file:
