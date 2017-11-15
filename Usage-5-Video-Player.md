@@ -2,6 +2,8 @@
 Once a Video File is loaded, you can play the video file by selecting:
 > Run --> Play Video
 
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/PV.PNG)
+
 This will launch the video and immediately begin playing it. 
 
 Please note, the video player always starts with the volume slider set to 0. 
