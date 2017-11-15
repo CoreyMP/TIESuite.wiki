@@ -14,6 +14,8 @@ When loading files, **please ignore the .gitkeep files** in the directories, if 
 To load a client theme, select:
 > Load Files --> Load Theme - Client
 
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LT.PNG)
+
 Select a Theme file and hit Open. 
 
 You have successfully loaded your client's theme into the software. 
@@ -21,6 +23,8 @@ You have successfully loaded your client's theme into the software.
 ## Loading a Counsellor Theme
 To load a counsellor theme, select:
 > Load Files --> Load Theme - Counsellor
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LT1.PNG)
 
 Select a Theme file and hit Open. 
 
@@ -30,6 +34,8 @@ You have successfully loaded your counsellor's theme into the software.
 To load a Workbook, select:
 > Load Files --> Load Workbook
 
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LW.PNG)
+
 Select a Workbook and hit Open. 
 
 You have successfully loaded your Workbook into the software. 
@@ -37,6 +43,8 @@ You have successfully loaded your Workbook into the software.
 ## Loading a Video File
 To load a counsellor theme, select:
 > Load Files --> Load Video File
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LV.PNG)
 
 Select a Theme file and hit Open. 
 
@@ -64,13 +72,19 @@ For Projects where you're not observing both the Client and Counselor at the sam
 Once you've loaded the files you want, select:
 > Project --> Save Project
 
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/SP1.PNG)
+
 Give your project a name and select Create Project. 
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/SP2.PNG)
 
 You have now created a new Project file. 
 
 ## Loading a Project 
 To load a Project, select:
 > Project --> Load Project
+
+![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LP.PNG)
 
 Select a Project file and hit Open. 
 
