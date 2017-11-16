@@ -6,6 +6,8 @@ The Purpose of this Wiki is to provide instructions on how to use the TIE Suite 
 
 The TIE-Suite is a piece of companion software designed to streamline the coding process for behavior change interventions. It functions by allowing the user to create custom themes from a master theme file (a document containing all the relevant intervention techniques), and allows the user to use these themes to easily codify a given intervention.
 
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/VID1.PNG)
+
 The TIE-Suite functions using project files, which themselves are an aggregation of smaller component files. A project file allows the user to quickly reload an existing project, should they need to stop coding mid-way through a session. A project file consists of the following:
 -	Client Coding Theme
 -	Counsellor Coding Theme
