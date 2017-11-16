@@ -65,7 +65,8 @@ To open the command line type "cmd" into the file explorer in the C:\Python27 fo
 
 ![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/WPIPD2.PNG)
 
-To install pip, type the following into the command line: python get-pip.py
+To install pip, type the following into the command line: 
+>python get-pip.py
 
 After a few seconds pip should be installed. Please note in the image here, I already have pip installed, so your output will be different. 
 
@@ -87,13 +88,15 @@ You can copy that into the file explorer, or easily navigate there by hand:
 
 Now we'll move our command line into the scripts directory as well. 
 
-Type the following into the command line: cd Scripts
+Type the following into the command line: 
+>cd Scripts
 
 ![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/WMODD2.png)
 
 Your command line is now in the scripts directory. From here we'll use pip to install the modules we need. 
 
-Type the following into the command line: pip install -r requirements.txt
+Type the following into the command line: 
+>pip install -r requirements.txt
 
 After a minute or 2, all the modules should be installed. Please note in the image here, I already have the modules installed, so your output will be different. 
 
