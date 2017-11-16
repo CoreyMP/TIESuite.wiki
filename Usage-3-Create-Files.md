@@ -12,7 +12,7 @@ Creating and initializing a new workbook is simple.
 Simply select: 
 >Create Files --> Create New Workbook
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LOADW.png)
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/LOADW.png)
 
 Enter the name the name of the workbook you'd like to create and hit:
 >Create Workbook
@@ -27,7 +27,7 @@ The TIE Suite comes with a built in function to simplify creating custom themes 
 Simply select:
 >Create Files --> Create New Theme
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LOADT1.PNG)
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/LOADT1.PNG)
 
 A new window will pop up showing **all** the behaviours included in the master list. To reference what behaviour corresponds to a given ID, please refer to the Theme Master List at:
 >Resources --> Theme-Master-List-1.2-Backup.txt
@@ -38,7 +38,7 @@ To include a behaviour in your custom Theme, simply click the button pertaining 
 
 For example, assuming we want to include behaviours 1.2, 1.7 and M17 in our custom Theme, which we've called "T-Rex:
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/LOADT2.PNG)
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/LOADT2.PNG)
 
 Hit Finish.
 
@@ -52,7 +52,7 @@ Navigate to the file:
 
 Open the File:
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/ADDT1.PNG)
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/ADDT1.PNG)
 
 To add a new custom behaviour, we're going to need 4 things:
 
@@ -74,7 +74,7 @@ Now, to write this into our theme, we will write it as:
 
 We will simply add this to the next line in our text file:
 
-![](https://github.com/CoreyMP/TIESuite/blob/master/Images/ADDT2.PNG)
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/ADDT2.PNG)
 
 Save your file. 
 
