@@ -110,5 +110,5 @@ Finally it's time to use the software.
 
 To run the TIE Suite, double click the TIE-Suite.py file. 
 
-
+![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/TIN6.PNG)
 
