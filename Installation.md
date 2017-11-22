@@ -59,7 +59,7 @@ If you can't find it, perform a search for python.exe on your computer; the fold
 
 ![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/WPIPD1.PNG)
 
-From here, we're going to open a windows command line. If you're not familiar with Bash, that's fine, I'll walk you through the instructions (you'll feel like a hacker by the end, I promise). 
+From here, we're going to open a windows command line. If you're not familiar with DOS, that's fine, I'll walk you through the instructions (you'll feel like a hacker by the end, I promise). 
 
 To open the command line type "cmd" into the file explorer in the C:\Python27 folder.
 
