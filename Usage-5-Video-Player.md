@@ -6,8 +6,6 @@ Once a Video File is loaded, you can play the video file by selecting:
 
 This will launch the video and immediately begin playing it. 
 
-Please note, the video player always starts with the volume slider set to 0. 
-
 The Video Player looks like this:
 
 ![](https://github.com/CoreyMP/TIESuiteAux/blob/master/Images/VID1.PNG)
